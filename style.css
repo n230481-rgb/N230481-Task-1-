@@ -244,3 +244,51 @@ footer {
     text-align: center;
     padding: 10px;
 }
+
+*{
+    box-sizing:border-box
+}
+img{
+    max-width:100%;
+    height:auto;
+}
+body{
+    margin:0;
+    overflow-x:hidden;
+}
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        padding: 10px;
+    }
+
+    table {
+        width: 100%;
+        max-width: 100%;
+        font-size: 12px;
+        table-layout: auto;
+    }
+
+    th, td {
+        padding: 6px;
+        word-break: break-word;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
